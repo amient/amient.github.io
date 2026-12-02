@@ -1,0 +1,58 @@
+AMIENT END USER LICENSE AGREEMENT
+Last updated: 2026-12-02
+
+This End User License Agreement ("Agreement") governs the use of all software
+made available by Amient Ltd. ("Amient"). By installing, accessing, or using
+any Amient software ("Software"), you agree to this Agreement. If you do not
+agree, or do not meet the eligibility requirement below, you must not use the
+Software.
+
+1. Eligibility
+The Software is not offered to the public. You may use the Software only if
+you are a current employee or contractor of Amient Ltd. and have been
+authorized by Amient to use it. Your right to use the Software ends
+automatically when your employment or engagement with Amient ends.
+
+2. License
+Subject to this Agreement, Amient grants you a limited, non-exclusive,
+non-transferable, revocable license to use the Software solely for the
+purpose of performing your work for Amient.
+
+3. Restrictions
+You must not:
+  a) copy, distribute, sublicense, sell, or otherwise make the Software
+     available to anyone who is not authorized by Amient;
+  b) reverse engineer, decompile, or disassemble the Software, except where
+     this restriction is prohibited by law;
+  c) use the Software for any purpose other than your work for Amient;
+  d) remove or alter any proprietary notices in the Software.
+
+4. Ownership
+The Software is licensed, not sold. Amient retains all rights, title, and
+interest in the Software, including all intellectual property rights.
+
+5. Confidentiality
+The Software and any non-public information related to it are confidential
+to Amient. You must not disclose them to any third party without Amient's
+prior written consent.
+
+6. Termination
+Amient may terminate this license at any time. Upon termination, or when you
+cease to be an employee or contractor of Amient, you must stop using the
+Software and delete all copies in your possession.
+
+7. No warranty
+The Software is provided "as is", without warranty of any kind, express or
+implied, to the maximum extent permitted by law.
+
+8. Limitation of liability
+To the maximum extent permitted by law, Amient shall not be liable for any
+indirect, incidental, special, or consequential damages arising from the use
+of or inability to use the Software.
+
+9. Changes
+Amient may update this Agreement from time to time. The current version is
+published at https://www.amient.io/eula.txt.
+
+10. Contact
+Questions about this Agreement can be directed to Amient via www.amient.io.
