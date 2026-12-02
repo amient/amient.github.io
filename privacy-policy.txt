@@ -1,0 +1,26 @@
+AMIENT PRIVACY POLICY
+Last updated: 2026-12-02
+
+1. No public software
+Amient does not offer any software, application, or service to the general
+public. All Amient software is private and provided solely to individuals and
+organizations that Amient has explicitly authorized.
+
+2. Authorized use only
+Any use of Amient software requires prior authorization from Amient.
+Unauthorized access or use is prohibited. If you have not been authorized,
+you must not install, access, or use any Amient software.
+
+3. Data
+Amient software is not intended to collect personal data from the public.
+Any data processed by Amient software belongs to its authorized users and is
+handled under the terms agreed with them. Amient does not sell or share such
+data with third parties.
+
+4. This website
+The website www.amient.io is a static site. It sets no cookies and collects no
+personal data. The hosting provider may keep standard server logs (such as IP
+addresses) for operational and security purposes.
+
+5. Contact
+Questions about this policy can be directed to Amient via www.amient.io.
